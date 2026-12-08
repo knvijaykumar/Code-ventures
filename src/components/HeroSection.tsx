@@ -1,4 +1,4 @@
-import { Calendar, MapPin, ArrowRight, Sparkles } from 'lucide-react';
+import { Calendar, MapPin, ArrowRight } from 'lucide-react';
 import { EVENT_META, GOOGLE_FORM_URL } from '../config/eventConfig';
 import { CountdownTimer } from './CountdownTimer';
 import { HeroLogoShowcase } from './HeroLogoShowcase';
@@ -23,8 +23,7 @@ export function HeroSection() {
           {/* Left Content */}
           <div className="lg:col-span-7 text-center lg:text-left">
             {/* Status Pill */}
-            <div className="inline-flex items-center gap-2 px-3.5 sm:px-4 py-1.5 rounded-full border border-cyan-400/40 bg-[#07122e]/80 backdrop-blur-md shadow-[0_0_24px_rgba(34,211,238,0.18)] mb-5">
-              <Sparkles className="w-3.5 h-3.5 text-amber-400 shrink-0" />
+            <div className="inline-flex items-center px-3.5 sm:px-4 py-1.5 rounded-full border border-cyan-400/40 bg-[#07122e]/80 backdrop-blur-md shadow-[0_0_24px_rgba(34,211,238,0.18)] mb-5">
               <span className="font-mono text-[11px] sm:text-xs tracking-[0.14em] sm:tracking-[0.18em] uppercase text-cyan-200">
                 Bapuji Institute of Engineering and Technology,Davangere
               </span>
@@ -41,15 +40,15 @@ export function HeroSection() {
 
               <div className="inline-flex items-start gap-2 sm:gap-3">
                 <h1 className="font-display text-[clamp(2.2rem,5.2vw,4rem)] font-black tracking-[0.06em] uppercase leading-[0.98]">
-                  <span className="block bg-gradient-to-b from-amber-200 via-cyan-300 to-blue-500 bg-clip-text text-transparent drop-shadow-[0_0_28px_rgba(34,211,238,0.4)]">
+                  <span className="block bg-gradient-to-b from-yellow-200 via-orange-400 to-pink-500 bg-clip-text text-transparent drop-shadow-[0_0_28px_rgba(251,146,60,0.38)]">
                     CODE
                   </span>
-                  <span className="block bg-gradient-to-b from-amber-200 via-cyan-300 to-blue-500 bg-clip-text text-transparent drop-shadow-[0_0_28px_rgba(37,99,235,0.45)]">
+                  <span className="block bg-gradient-to-b from-yellow-200 via-orange-400 to-pink-500 bg-clip-text text-transparent drop-shadow-[0_0_28px_rgba(236,72,153,0.38)]">
                     VENTURES
                   </span>
                 </h1>
 
-                <span className="font-display text-sm sm:text-lg lg:text-xl font-black tracking-widest bg-gradient-to-b from-cyan-300 to-blue-400 bg-clip-text text-transparent drop-shadow-[0_0_14px_rgba(34,211,238,0.65)] mt-1">
+                <span className="font-display text-sm sm:text-lg lg:text-xl font-black tracking-widest bg-gradient-to-b from-cyan-300 via-indigo-400 to-pink-400 bg-clip-text text-transparent drop-shadow-[0_0_14px_rgba(168,85,247,0.6)] mt-1">
                   2026
                 </span>
               </div>
