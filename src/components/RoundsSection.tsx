@@ -170,15 +170,28 @@ export function RoundsSection() {
                     )}
                   </div>
 
-                  {/* Footer HUD Status */}
-                  <div className="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between">
-                    <span className="font-mono text-[11px] tracking-[0.18em] uppercase text-slate-400 flex items-center gap-2">
-                      <ShieldAlert className={`w-3.5 h-3.5 ${isActive ? 'text-cyan-400' : 'text-slate-500'}`} />
-                      {isActive ? 'Briefing Active' : 'Details Pending'}
-                    </span>
-                    <span className="font-mono text-xs text-slate-500">
-                      0{round.id} / 03
-                    </span>
+                  {/* Footer HUD Status & Challenge Designer Credit */}
+                  <div className="mt-6 pt-4 border-t border-slate-800/80 space-y-3">
+                    {round.designedBy && (
+                      <div className="rounded-lg border border-cyan-400/20 bg-[#040b22]/75 px-3 py-2">
+                        <span className="block font-mono text-[10px] tracking-[0.2em] uppercase text-cyan-300/80">
+                          CHALLENGE DESIGNED BY
+                        </span>
+                        <span className="block mt-0.5 font-hud text-sm font-semibold tracking-wide text-slate-100">
+                          {round.designedBy}
+                        </span>
+                      </div>
+                    )}
+
+                    <div className="flex items-center justify-between">
+                      <span className="font-mono text-[11px] tracking-[0.18em] uppercase text-slate-400 flex items-center gap-2">
+                        <ShieldAlert className={`w-3.5 h-3.5 ${isActive ? 'text-cyan-400' : 'text-slate-500'}`} />
+                        {isActive ? 'Briefing Active' : 'Details Pending'}
+                      </span>
+                      <span className="font-mono text-xs text-slate-500">
+                        0{round.id} / 03
+                      </span>
+                    </div>
                   </div>
                 </article>
               </RevealOnScroll>

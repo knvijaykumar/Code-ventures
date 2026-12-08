@@ -50,6 +50,7 @@ export interface RoundItem {
   duration?: string;
   tagline?: string;
   levels?: RoundLevel[];
+  designedBy?: string;
 }
 
 export const COMPETITION_ROUNDS: RoundItem[] = [
@@ -66,6 +67,7 @@ export const COMPETITION_ROUNDS: RoundItem[] = [
       { number: '02', label: 'LEVEL 02 – CLUE HUNTER', icon: 'clue' },
       { number: '03', label: 'LEVEL 03 – FINAL ESCAPE', icon: 'unlock' },
     ],
+    designedBy: 'Vijay Kumar K N',
   },
   {
     id: 2,
@@ -73,6 +75,7 @@ export const COMPETITION_ROUNDS: RoundItem[] = [
     accent: 'purple',
     name: '',
     description: '',
+    designedBy: 'Umer H U',
   },
   {
     id: 3,
@@ -80,6 +83,7 @@ export const COMPETITION_ROUNDS: RoundItem[] = [
     accent: 'red',
     name: '',
     description: '',
+    designedBy: 'Adarsha B U',
   },
 ];
 
