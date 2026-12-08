@@ -6,6 +6,7 @@
  */
 
 export const GOOGLE_FORM_URL = 'https://forms.gle/GUKJwiBDAZ9nGD5HA';
+export const WHATSAPP_COMMUNITY_URL = 'https://chat.whatsapp.com/GqcQY0l3bbNFqXL1ESwdqJ';
 
 export interface EventMeta {
   name: string;

@@ -30,15 +30,30 @@ export function HeroSection() {
               </span>
             </div>
 
-            {/* Event Title */}
-            <h1 className="font-display text-[clamp(2.15rem,5vw,3.75rem)] font-black tracking-[0.08em] uppercase leading-[1.06] text-white">
-              <span className="drop-shadow-[0_0_26px_rgba(37,99,235,0.45)]">
-                CODE{' '}
+            {/* Event Title — Neon Script "Welcome to" + Bold Gradient Display + "2026" */}
+            <div className="relative inline-block pt-4 sm:pt-5">
+              <span
+                className="pointer-events-none block lg:inline-block lg:absolute lg:-top-2 lg:-left-1 text-2xl sm:text-3xl lg:text-4xl text-cyan-300 -rotate-6 drop-shadow-[0_0_16px_rgba(34,211,238,0.9)] select-none mb-1 lg:mb-0"
+                style={{ fontFamily: '"Yellowtail", cursive' }}
+              >
+                Welcome to
               </span>
-              <span className="bg-gradient-to-r from-cyan-300 via-blue-400 to-cyan-200 bg-clip-text text-transparent drop-shadow-[0_0_28px_rgba(34,211,238,0.4)]">
-                VENTURES
-              </span>
-            </h1>
+
+              <div className="inline-flex items-start gap-2 sm:gap-3">
+                <h1 className="font-display text-[clamp(2.2rem,5.2vw,4rem)] font-black tracking-[0.06em] uppercase leading-[0.98]">
+                  <span className="block bg-gradient-to-b from-amber-200 via-cyan-300 to-blue-500 bg-clip-text text-transparent drop-shadow-[0_0_28px_rgba(34,211,238,0.4)]">
+                    CODE
+                  </span>
+                  <span className="block bg-gradient-to-b from-amber-200 via-cyan-300 to-blue-500 bg-clip-text text-transparent drop-shadow-[0_0_28px_rgba(37,99,235,0.45)]">
+                    VENTURES
+                  </span>
+                </h1>
+
+                <span className="font-display text-sm sm:text-lg lg:text-xl font-black tracking-widest bg-gradient-to-b from-cyan-300 to-blue-400 bg-clip-text text-transparent drop-shadow-[0_0_14px_rgba(34,211,238,0.65)] mt-1">
+                  2026
+                </span>
+              </div>
+            </div>
 
             {/* Department Branding */}
             <div className="mt-4 space-y-1">

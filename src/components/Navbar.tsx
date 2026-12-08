@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Menu, X, ExternalLink } from 'lucide-react';
-import { EVENT_META, GOOGLE_FORM_URL } from '../config/eventConfig';
+import { EVENT_META, GOOGLE_FORM_URL, WHATSAPP_COMMUNITY_URL } from '../config/eventConfig';
+import { WhatsAppIcon } from './WhatsAppIcon';
 
 const NAV_LINKS = [
   { label: 'About', href: '#about' },
@@ -14,9 +15,22 @@ const NAV_LINKS = [
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [activeHref, setActiveHref] = useState('#about');
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24);
+    const onScroll = () => {
+      setScrolled(window.scrollY > 24);
+
+      const scrollPos = window.scrollY + 140;
+      for (let i = NAV_LINKS.length - 1; i >= 0; i--) {
+        const el = document.querySelector(NAV_LINKS[i].href);
+        if (el instanceof HTMLElement && el.offsetTop <= scrollPos) {
+          setActiveHref(NAV_LINKS[i].href);
+          break;
+        }
+      }
+    };
+
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
@@ -27,9 +41,9 @@ export function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 animate-logo-enter ${
         scrolled
-          ? 'bg-[#04091b]/90 backdrop-blur-xl border-b border-cyan-400/25 shadow-[0_8px_32px_rgba(2,6,23,0.75)]'
+          ? 'bg-[#04091b]/90 backdrop-blur-xl border-b border-cyan-400/30 shadow-[0_8px_32px_rgba(2,6,23,0.75),0_1px_18px_rgba(34,211,238,0.16)]'
           : 'bg-transparent border-b border-transparent'
       }`}
     >
@@ -58,29 +72,76 @@ export function Navbar() {
             </div>
           </a>
 
-          {/* Desktop Links */}
-          <nav className="hidden lg:flex items-center gap-1 xl:gap-2">
-            {NAV_LINKS.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                className="px-3 xl:px-3.5 py-2 font-hud text-sm font-semibold tracking-[0.12em] uppercase text-slate-300 hover:text-cyan-300 rounded-md hover:bg-white/5 transition-all whitespace-nowrap"
-              >
-                {link.label}
-              </a>
-            ))}
+          {/* Desktop Futuristic HUD Pill Navigation */}
+          <nav
+            aria-label="Primary Navigation"
+            className="relative hidden lg:flex items-center gap-1 px-2 py-1.5 rounded-full border border-cyan-400/35 bg-[#050d26]/85 backdrop-blur-xl shadow-[0_0_28px_rgba(34,211,238,0.18)] overflow-hidden"
+          >
+            {/* Subtle Continuous Ambient Shine Across HUD Nav */}
+            <div
+              className="pointer-events-none absolute inset-y-0 w-1/3 bg-gradient-to-r from-transparent via-cyan-300/15 to-transparent animate-logo-shine"
+              aria-hidden="true"
+            />
+
+            {NAV_LINKS.map((link) => {
+              const isActive = activeHref === link.href;
+              return (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  onClick={() => setActiveHref(link.href)}
+                  className={`group relative px-2.5 xl:px-3.5 py-1.5 rounded-full font-hud text-xs xl:text-sm font-bold tracking-[0.1em] xl:tracking-[0.14em] uppercase transition-all duration-200 whitespace-nowrap border overflow-hidden active:scale-95 active:border-amber-300/80 active:shadow-[0_0_22px_rgba(34,211,238,0.6)] ${
+                    isActive
+                      ? 'text-cyan-100 border-cyan-400/60 bg-gradient-to-r from-blue-600/40 to-cyan-500/30 shadow-[0_0_18px_rgba(34,211,238,0.32)]'
+                      : 'text-slate-300 border-transparent hover:text-cyan-200 hover:border-cyan-400/45 hover:bg-cyan-400/12 hover:shadow-[0_0_16px_rgba(34,211,238,0.22)]'
+                  }`}
+                >
+                  {/* Hover / Touch Shine Sweep */}
+                  <span
+                    className="pointer-events-none absolute inset-y-0 -left-full w-full bg-gradient-to-r from-transparent via-white/30 to-transparent skew-x-[-20deg] transition-transform duration-500 group-hover:translate-x-[200%] group-active:translate-x-[200%]"
+                    aria-hidden="true"
+                  />
+
+                  <span className="relative z-10 flex items-center gap-1.5">
+                    {isActive && (
+                      <span className="w-1.5 h-1.5 rounded-full bg-amber-400 shadow-[0_0_8px_#fbbf24] animate-pulse" />
+                    )}
+                    {link.label}
+                  </span>
+                  <span
+                    className={`pointer-events-none absolute bottom-0.5 left-1/2 -translate-x-1/2 h-[2px] rounded-full bg-gradient-to-r from-blue-400 via-cyan-300 to-amber-300 transition-all duration-300 ${
+                      isActive ? 'w-3/5 opacity-95' : 'w-0 opacity-0 group-hover:w-3/5 group-hover:opacity-85'
+                    }`}
+                  />
+                </a>
+              );
+            })}
           </nav>
 
-          {/* Desktop CTA + Mobile Menu Toggle */}
-          <div className="flex items-center gap-3">
+          {/* Desktop CTAs + Mobile Menu Toggle */}
+          <div className="flex items-center gap-2.5">
+            <a
+              href={WHATSAPP_COMMUNITY_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group relative overflow-hidden hidden lg:inline-flex items-center gap-1.5 px-3 xl:px-3.5 py-2 rounded-md font-hud text-xs xl:text-sm font-bold tracking-[0.1em] xl:tracking-[0.12em] uppercase text-cyan-200 bg-[#050d26]/75 hover:bg-cyan-500/12 border border-cyan-400/50 hover:border-cyan-300 shadow-[0_0_16px_rgba(34,211,238,0.18)] hover:shadow-[0_0_24px_rgba(34,211,238,0.45)] hover:-translate-y-0.5 active:scale-95 transition-all duration-200 whitespace-nowrap"
+            >
+              <WhatsAppIcon className="w-4 h-4 text-cyan-300 group-hover:text-amber-300 transition-colors" />
+              <span>Join Community</span>
+            </a>
+
             <a
               href={GOOGLE_FORM_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-md font-hud text-sm font-bold tracking-[0.14em] uppercase text-white bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-500 hover:from-blue-500 hover:via-cyan-500 hover:to-cyan-400 border border-cyan-300/30 shadow-[0_0_20px_rgba(37,99,235,0.45)] hover:shadow-[0_0_26px_rgba(34,211,238,0.6)] transition-all duration-300 whitespace-nowrap"
+              className="group relative overflow-hidden hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-md font-hud text-sm font-bold tracking-[0.14em] uppercase text-white bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-500 hover:from-blue-500 hover:via-cyan-500 hover:to-cyan-400 border border-cyan-300/40 shadow-[0_0_22px_rgba(37,99,235,0.5)] hover:shadow-[0_0_30px_rgba(34,211,238,0.7)] active:scale-95 transition-all duration-200 whitespace-nowrap"
             >
-              <span>Register Now</span>
-              <ExternalLink className="w-3.5 h-3.5" />
+              <span
+                className="pointer-events-none absolute inset-y-0 w-1/2 bg-gradient-to-r from-transparent via-white/35 to-transparent animate-logo-shine"
+                aria-hidden="true"
+              />
+              <span className="relative z-10">Register Now</span>
+              <ExternalLink className="relative z-10 w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
             </a>
 
             <button
@@ -88,7 +149,7 @@ export function Navbar() {
               onClick={() => setMobileOpen((prev) => !prev)}
               aria-label="Toggle navigation menu"
               aria-expanded={mobileOpen}
-              className="lg:hidden inline-flex items-center justify-center p-2.5 rounded-lg border border-slate-700/80 bg-slate-900/80 text-slate-200 hover:text-cyan-300 hover:border-cyan-500/40 transition-colors"
+              className="lg:hidden inline-flex items-center justify-center p-2.5 rounded-lg border border-cyan-400/35 bg-[#050d26]/90 text-cyan-200 hover:text-white hover:border-cyan-300/70 hover:shadow-[0_0_16px_rgba(34,211,238,0.3)] active:scale-90 active:bg-cyan-400/20 transition-all duration-200"
             >
               {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
@@ -98,26 +159,56 @@ export function Navbar() {
 
       {/* Mobile & Tablet Drawer */}
       {mobileOpen && (
-        <div className="lg:hidden border-t border-cyan-400/20 bg-[#050b1f]/95 backdrop-blur-xl px-4 py-4 space-y-2">
-          {NAV_LINKS.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              onClick={handleNavClick}
-              className="block px-4 py-2.5 rounded-lg font-hud text-base font-semibold tracking-[0.14em] uppercase text-slate-200 hover:text-cyan-300 hover:bg-white/5 transition-colors"
-            >
-              {link.label}
-            </a>
-          ))}
+        <div className="lg:hidden border-t border-cyan-400/25 bg-[#050b1f]/95 backdrop-blur-xl px-4 py-4 space-y-2 shadow-[0_12px_32px_rgba(2,6,23,0.85)]">
+          {NAV_LINKS.map((link) => {
+            const isActive = activeHref === link.href;
+            return (
+              <a
+                key={link.href}
+                href={link.href}
+                onClick={() => {
+                  setActiveHref(link.href);
+                  handleNavClick();
+                }}
+                className={`group relative overflow-hidden flex items-center justify-between px-4 py-2.5 rounded-lg font-hud text-base font-bold tracking-[0.14em] uppercase border transition-all duration-200 active:scale-[0.98] active:bg-cyan-400/20 active:border-cyan-300/60 active:shadow-[0_0_18px_rgba(34,211,238,0.35)] ${
+                  isActive
+                    ? 'text-cyan-200 border-cyan-400/45 bg-gradient-to-r from-blue-600/30 to-cyan-500/20 shadow-[0_0_14px_rgba(34,211,238,0.2)]'
+                    : 'text-slate-200 border-transparent hover:text-cyan-300 hover:bg-white/5 hover:border-cyan-400/25'
+                }`}
+              >
+                <span className="relative z-10 flex items-center gap-2">
+                  {isActive && (
+                    <span className="w-1.5 h-1.5 rounded-full bg-amber-400 shadow-[0_0_8px_#fbbf24]" />
+                  )}
+                  {link.label}
+                </span>
+              </a>
+            );
+          })}
+          <a
+            href={WHATSAPP_COMMUNITY_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={handleNavClick}
+            className="mt-2 flex items-center justify-center gap-2 w-full px-4 py-3 rounded-lg font-hud text-base font-bold tracking-[0.14em] uppercase text-cyan-200 bg-[#050d26]/80 border border-cyan-400/50 hover:border-cyan-300 shadow-[0_0_18px_rgba(34,211,238,0.2)] hover:shadow-[0_0_26px_rgba(34,211,238,0.4)] active:scale-[0.98] transition-all duration-200"
+          >
+            <WhatsAppIcon className="w-4 h-4 text-cyan-300" />
+            <span>Join Community</span>
+          </a>
+
           <a
             href={GOOGLE_FORM_URL}
             target="_blank"
             rel="noopener noreferrer"
             onClick={handleNavClick}
-            className="mt-3 flex items-center justify-center gap-2 w-full px-4 py-3 rounded-lg font-hud text-base font-bold tracking-[0.14em] uppercase text-white bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-500 border border-cyan-300/30 shadow-[0_0_20px_rgba(37,99,235,0.45)]"
+            className="relative overflow-hidden mt-3 flex items-center justify-center gap-2 w-full px-4 py-3 rounded-lg font-hud text-base font-bold tracking-[0.14em] uppercase text-white bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-500 border border-cyan-300/40 shadow-[0_0_22px_rgba(37,99,235,0.45)] active:scale-[0.98] transition-transform duration-200"
           >
-            <span>Register Now</span>
-            <ExternalLink className="w-4 h-4" />
+            <span
+              className="pointer-events-none absolute inset-y-0 w-1/2 bg-gradient-to-r from-transparent via-white/35 to-transparent animate-logo-shine"
+              aria-hidden="true"
+            />
+            <span className="relative z-10">Register Now</span>
+            <ExternalLink className="relative z-10 w-4 h-4" />
           </a>
         </div>
       )}

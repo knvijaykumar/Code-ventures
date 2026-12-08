@@ -1,5 +1,6 @@
 import { MapPin, Mail, Phone } from 'lucide-react';
-import { EVENT_META, FOOTER_CONTACT } from '../config/eventConfig';
+import { EVENT_META, FOOTER_CONTACT, WHATSAPP_COMMUNITY_URL } from '../config/eventConfig';
+import { WhatsAppIcon } from './WhatsAppIcon';
 
 export function Footer() {
   return (
@@ -64,6 +65,18 @@ export function Footer() {
                 </span>
               </li>
             </ul>
+
+            <div className="mt-5">
+              <a
+                href={WHATSAPP_COMMUNITY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex items-center gap-2.5 px-4 py-2.5 rounded-lg font-hud text-xs sm:text-sm font-bold tracking-[0.14em] uppercase text-cyan-200 bg-[#050d26]/75 hover:bg-cyan-500/12 border border-cyan-400/50 hover:border-cyan-300 shadow-[0_0_18px_rgba(34,211,238,0.2)] hover:shadow-[0_0_28px_rgba(34,211,238,0.45)] hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
+              >
+                <WhatsAppIcon className="w-4 h-4 text-cyan-300 group-hover:text-amber-300 transition-colors shrink-0" />
+                <span>JOIN OUR WHATSAPP COMMUNITY</span>
+              </a>
+            </div>
           </div>
         </div>
 
