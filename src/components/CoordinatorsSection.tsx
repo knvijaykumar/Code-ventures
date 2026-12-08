@@ -57,7 +57,7 @@ export function CoordinatorsSection() {
             const displayEmail = coord.email.trim();
 
             return (
-              <RevealOnScroll key={coord.id} delayMs={Math.min(idx, 3) * 80}>
+              <RevealOnScroll key={coord.id} delayMs={Math.min(idx, 2) * 50}>
                 <article
                   className={`group relative h-full p-6 rounded-2xl border bg-[#071029]/85 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1.5 flex flex-col items-center text-center ${theme.border} ${theme.glow}`}
                 >
