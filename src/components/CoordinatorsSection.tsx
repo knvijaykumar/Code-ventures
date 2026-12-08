@@ -62,13 +62,10 @@ export function CoordinatorsSection() {
                   className={`group relative h-full p-6 rounded-2xl border bg-[#071029]/85 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1.5 flex flex-col items-center text-center ${theme.border} ${theme.glow}`}
                 >
                   {/* CODE VENTURES Card Brand Badge */}
-                  <div
-                    className="absolute top-3.5 right-3.5 w-8 h-8 rounded-full overflow-hidden bg-[#02081b] border border-cyan-400/50 p-0.5 shadow-[0_0_12px_rgba(34,211,238,0.25)]"
-                    aria-hidden="true"
-                  >
+                  <div className="absolute top-3.5 right-3.5 w-11 h-11 rounded-full overflow-hidden bg-[#02081b] border border-cyan-400/65 ring-1 ring-blue-500/40 p-0.5 shadow-[0_0_16px_rgba(34,211,238,0.35)]">
                     <img
                       src="/code-ventures-logo.jpg"
-                      alt=""
+                      alt="CODE VENTURES logo"
                       className="w-full h-full object-contain rounded-full select-none"
                     />
                   </div>
