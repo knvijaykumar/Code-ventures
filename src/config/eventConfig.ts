@@ -134,7 +134,7 @@ export const STUDENT_COORDINATORS: Coordinator[] = [
   },
   {
     id: 'coord-3',
-    name: 'Vijay Kumar K N',
+    name: 'K N Vijay Kumar',
     role: 'Student Coordinator',
     photoUrl: '/coordinators/vijay.png',
     phone: '9008181187',
