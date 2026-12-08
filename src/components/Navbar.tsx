@@ -47,35 +47,35 @@ export function Navbar() {
           : 'bg-transparent border-b border-transparent'
       }`}
     >
-      <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-10">
-        <div className="flex items-center justify-between h-16 sm:h-20">
-          {/* Brand */}
+      <div className="w-full px-3 sm:px-4 lg:px-5">
+        <div className="flex items-center justify-between gap-2 h-14 sm:h-16">
+          {/* Brand (Full Left) */}
           <a
             href="#hero"
-            className="flex items-center gap-3 group focus:outline-none"
+            className="flex items-center gap-2.5 group focus:outline-none shrink-0"
           >
-            <div className="relative w-10 h-10 rounded-full overflow-hidden bg-[#02081b] border border-cyan-400/60 ring-1 ring-blue-500/40 shadow-[0_0_16px_rgba(34,211,238,0.28)] group-hover:border-cyan-300 group-hover:shadow-[0_0_22px_rgba(34,211,238,0.45)] transition-all p-0.5 shrink-0">
+            <div className="relative w-9 h-9 rounded-full overflow-hidden bg-[#02081b] border border-cyan-400/60 ring-1 ring-blue-500/40 shadow-[0_0_14px_rgba(34,211,238,0.28)] group-hover:border-cyan-300 group-hover:shadow-[0_0_20px_rgba(34,211,238,0.45)] transition-all p-0.5 shrink-0">
               <img
                 src="/code-ventures-logo.jpg"
                 alt="CODE VENTURES official logo"
                 className="w-full h-full object-contain rounded-full"
               />
-              <span className="absolute top-0 right-0 w-2 h-2 rounded-full bg-amber-400 shadow-[0_0_8px_#fbbf24]" />
+              <span className="absolute top-0 right-0 w-1.5 h-1.5 rounded-full bg-amber-400 shadow-[0_0_8px_#fbbf24]" />
             </div>
             <div className="flex flex-col">
-              <span className="font-display text-sm sm:text-base font-bold tracking-[0.18em] text-white group-hover:text-cyan-300 transition-colors whitespace-nowrap">
+              <span className="font-display text-xs sm:text-sm font-bold tracking-[0.16em] text-white group-hover:text-cyan-300 transition-colors whitespace-nowrap">
                 {EVENT_META.name}
               </span>
-              <span className="font-mono text-[10px] tracking-[0.18em] uppercase text-cyan-200/80 whitespace-nowrap">
+              <span className="font-mono text-[9px] tracking-[0.16em] uppercase text-cyan-200/80 whitespace-nowrap">
                 CSBS &bull; {EVENT_META.institution}
               </span>
             </div>
           </a>
 
-          {/* Desktop Futuristic HUD Pill Navigation */}
+          {/* Desktop Futuristic HUD Pill Navigation (Compact Center) */}
           <nav
             aria-label="Primary Navigation"
-            className="relative hidden lg:flex items-center gap-1 px-2 py-1.5 rounded-full border border-cyan-400/35 bg-[#050d26]/85 backdrop-blur-xl shadow-[0_0_28px_rgba(34,211,238,0.18)] overflow-hidden"
+            className="relative hidden lg:flex items-center gap-0.5 px-1.5 py-1 rounded-full border border-cyan-400/35 bg-[#050d26]/85 backdrop-blur-xl shadow-[0_0_24px_rgba(34,211,238,0.16)] overflow-hidden"
           >
             {/* Subtle Continuous Ambient Shine Across HUD Nav */}
             <div
@@ -90,10 +90,10 @@ export function Navbar() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setActiveHref(link.href)}
-                  className={`group relative px-2.5 xl:px-3.5 py-1.5 rounded-full font-hud text-xs xl:text-sm font-bold tracking-[0.1em] xl:tracking-[0.14em] uppercase transition-all duration-200 whitespace-nowrap border overflow-hidden active:scale-95 active:border-amber-300/80 active:shadow-[0_0_22px_rgba(34,211,238,0.6)] ${
+                  className={`group relative px-2.5 xl:px-3 py-1 rounded-full font-hud text-[11px] xl:text-xs font-bold tracking-[0.1em] uppercase transition-all duration-200 whitespace-nowrap border overflow-hidden active:scale-95 active:border-amber-300/80 active:shadow-[0_0_20px_rgba(34,211,238,0.6)] ${
                     isActive
-                      ? 'text-cyan-100 border-cyan-400/60 bg-gradient-to-r from-blue-600/40 to-cyan-500/30 shadow-[0_0_18px_rgba(34,211,238,0.32)]'
-                      : 'text-slate-300 border-transparent hover:text-cyan-200 hover:border-cyan-400/45 hover:bg-cyan-400/12 hover:shadow-[0_0_16px_rgba(34,211,238,0.22)]'
+                      ? 'text-cyan-100 border-cyan-400/60 bg-gradient-to-r from-blue-600/40 to-cyan-500/30 shadow-[0_0_14px_rgba(34,211,238,0.3)]'
+                      : 'text-slate-300 border-transparent hover:text-cyan-200 hover:border-cyan-400/45 hover:bg-cyan-400/12 hover:shadow-[0_0_14px_rgba(34,211,238,0.2)]'
                   }`}
                 >
                   {/* Hover / Touch Shine Sweep */}
@@ -118,15 +118,15 @@ export function Navbar() {
             })}
           </nav>
 
-          {/* Desktop CTAs + Mobile Menu Toggle */}
-          <div className="flex items-center gap-2.5">
+          {/* Desktop CTAs (Full Right) + Mobile Menu Toggle */}
+          <div className="flex items-center gap-2 shrink-0">
             <a
               href={WHATSAPP_COMMUNITY_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="group relative overflow-hidden hidden lg:inline-flex items-center gap-1.5 px-3 xl:px-3.5 py-2 rounded-md font-hud text-xs xl:text-sm font-bold tracking-[0.1em] xl:tracking-[0.12em] uppercase text-cyan-200 bg-[#050d26]/75 hover:bg-cyan-500/12 border border-cyan-400/50 hover:border-cyan-300 shadow-[0_0_16px_rgba(34,211,238,0.18)] hover:shadow-[0_0_24px_rgba(34,211,238,0.45)] hover:-translate-y-0.5 active:scale-95 transition-all duration-200 whitespace-nowrap"
+              className="group relative overflow-hidden hidden lg:inline-flex items-center gap-1.5 px-2.5 xl:px-3 py-1.5 rounded-md font-hud text-[11px] xl:text-xs font-bold tracking-[0.1em] uppercase text-cyan-200 bg-[#050d26]/75 hover:bg-cyan-500/12 border border-cyan-400/50 hover:border-cyan-300 shadow-[0_0_14px_rgba(34,211,238,0.18)] hover:shadow-[0_0_22px_rgba(34,211,238,0.45)] hover:-translate-y-0.5 active:scale-95 transition-all duration-200 whitespace-nowrap"
             >
-              <WhatsAppIcon className="w-4 h-4 text-cyan-300 group-hover:text-amber-300 transition-colors" />
+              <WhatsAppIcon className="w-3.5 h-3.5 text-cyan-300 group-hover:text-amber-300 transition-colors" />
               <span>Join Community</span>
             </a>
 
@@ -134,14 +134,14 @@ export function Navbar() {
               href={GOOGLE_FORM_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="group relative overflow-hidden hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-md font-hud text-sm font-bold tracking-[0.14em] uppercase text-white bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-500 hover:from-blue-500 hover:via-cyan-500 hover:to-cyan-400 border border-cyan-300/40 shadow-[0_0_22px_rgba(37,99,235,0.5)] hover:shadow-[0_0_30px_rgba(34,211,238,0.7)] active:scale-95 transition-all duration-200 whitespace-nowrap"
+              className="group relative overflow-hidden hidden sm:inline-flex items-center gap-1.5 px-3 xl:px-3.5 py-1.5 rounded-md font-hud text-[11px] xl:text-xs font-bold tracking-[0.12em] uppercase text-white bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-500 hover:from-blue-500 hover:via-cyan-500 hover:to-cyan-400 border border-cyan-300/40 shadow-[0_0_18px_rgba(37,99,235,0.45)] hover:shadow-[0_0_26px_rgba(34,211,238,0.68)] active:scale-95 transition-all duration-200 whitespace-nowrap"
             >
               <span
                 className="pointer-events-none absolute inset-y-0 w-1/2 bg-gradient-to-r from-transparent via-white/35 to-transparent animate-logo-shine"
                 aria-hidden="true"
               />
               <span className="relative z-10">Register Now</span>
-              <ExternalLink className="relative z-10 w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+              <ExternalLink className="relative z-10 w-3 h-3 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
             </a>
 
             <button
@@ -149,7 +149,7 @@ export function Navbar() {
               onClick={() => setMobileOpen((prev) => !prev)}
               aria-label="Toggle navigation menu"
               aria-expanded={mobileOpen}
-              className="lg:hidden inline-flex items-center justify-center p-2.5 rounded-lg border border-cyan-400/35 bg-[#050d26]/90 text-cyan-200 hover:text-white hover:border-cyan-300/70 hover:shadow-[0_0_16px_rgba(34,211,238,0.3)] active:scale-90 active:bg-cyan-400/20 transition-all duration-200"
+              className="lg:hidden inline-flex items-center justify-center p-2 rounded-lg border border-cyan-400/35 bg-[#050d26]/90 text-cyan-200 hover:text-white hover:border-cyan-300/70 hover:shadow-[0_0_16px_rgba(34,211,238,0.3)] active:scale-90 active:bg-cyan-400/20 transition-all duration-200"
             >
               {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
