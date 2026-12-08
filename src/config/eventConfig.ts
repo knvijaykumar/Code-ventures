@@ -289,6 +289,6 @@ export const FAQ_ITEMS: FaqItem[] = [
 export const FOOTER_CONTACT = {
   emailPlaceholder: 'vijaykumarkn20@gmail.com',
   phonePlaceholder: '+91 90081 81187',
-  venue: 'BIET, Davangere',
+  venue: 'Bapuji Institute of Engineering and Technology, Davangere',
 };
 

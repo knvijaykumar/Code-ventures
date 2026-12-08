@@ -24,7 +24,8 @@ export function Footer() {
               A student competition combining mindset, business, and technology.
             </p>
             <p className="mt-2.5 text-xs font-medium text-cyan-300/90 leading-relaxed max-w-xs">
-              Organised by Department of Computer Science and Business Systems (CSBS), BIET, Davangere.
+              Organised by Department of Computer Science and Business Systems (CSBS),{' '}
+              {FOOTER_CONTACT.venue}.
             </p>
           </div>
 
@@ -68,7 +69,7 @@ export function Footer() {
 
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs font-mono text-slate-500">
           <span>
-            &copy; 2026 {EVENT_META.name} &mdash; {EVENT_META.institution}
+            &copy; 2026 {EVENT_META.name} &mdash; {FOOTER_CONTACT.venue}
           </span>
           <span className="tracking-widest uppercase">
             MINDSET &bull; BUSINESS &bull; TECHNOLOGY
