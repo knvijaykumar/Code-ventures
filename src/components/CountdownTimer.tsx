@@ -77,7 +77,7 @@ export function CountdownTimer() {
       aria-label="Countdown to CODE VENTURES"
     >
       <span className="font-mono text-[10px] sm:text-[11px] tracking-[0.24em] uppercase text-cyan-300/90 mb-2">
-        T-MINUS // COUNTDOWN (IST)
+        SQUAD TIME STARTS IN
       </span>
 
       <div className="relative inline-flex items-center gap-1.5 sm:gap-2.5 px-2.5 sm:px-4 py-2.5 sm:py-3 rounded-2xl border border-cyan-400/35 bg-[#040b22]/90 backdrop-blur-xl shadow-[0_0_32px_rgba(37,99,235,0.28),0_0_48px_rgba(168,85,247,0.18)] max-w-full">

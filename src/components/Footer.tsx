@@ -48,9 +48,12 @@ export function Footer() {
 
           {/* Contact Placeholders */}
           <div>
-            <h3 className="font-hud text-sm font-bold tracking-[0.2em] uppercase text-slate-300 mb-4">
+            <h3 className="font-hud text-sm font-bold tracking-[0.2em] uppercase text-slate-300 mb-2">
               Contact
             </h3>
+            <p className="text-xs sm:text-sm text-cyan-200/85 mb-4 leading-relaxed">
+              Need help with the website? Feel free to get in touch with us!
+            </p>
             <ul className="space-y-2.5 text-sm text-slate-400">
               <li className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-cyan-400 shrink-0" />
