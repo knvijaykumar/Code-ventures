@@ -31,7 +31,7 @@ export function AnnouncementSection() {
       <div className="max-w-[1100px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <RevealOnScroll>
           <SectionHeader
-            index="06"
+            index="07"
             eyebrow="Classified Transmission"
             title="SPECIAL ANNOUNCEMENT"
             accent="red"

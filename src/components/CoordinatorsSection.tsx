@@ -38,7 +38,7 @@ export function CoordinatorsSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <RevealOnScroll>
           <SectionHeader
-            index="07"
+            index="06"
             eyebrow="Command Roster"
             title="Student Coordinators"
             subtitle="Reach out to the organizing team at BIET, Davangere for event queries and team coordination."

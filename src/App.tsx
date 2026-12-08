@@ -24,8 +24,8 @@ export function App() {
         <RegistrationSection />
         <FaqSection />
         <RoundsSection />
-        <AnnouncementSection />
         <CoordinatorsSection />
+        <AnnouncementSection />
       </main>
       <Footer />
     </div>
