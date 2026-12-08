@@ -47,7 +47,7 @@ export function Navbar() {
           : 'bg-transparent border-b border-transparent'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-10">
         <div className="flex items-center justify-between h-16 sm:h-20">
           {/* Brand */}
           <a
@@ -63,7 +63,7 @@ export function Navbar() {
               <span className="absolute top-0 right-0 w-2 h-2 rounded-full bg-amber-400 shadow-[0_0_8px_#fbbf24]" />
             </div>
             <div className="flex flex-col">
-              <span className="font-display text-sm sm:text-base font-bold tracking-[0.18em] text-white group-hover:text-cyan-300 transition-colors">
+              <span className="font-display text-sm sm:text-base font-bold tracking-[0.18em] text-white group-hover:text-cyan-300 transition-colors whitespace-nowrap">
                 {EVENT_META.name}
               </span>
               <span className="font-mono text-[10px] tracking-[0.18em] uppercase text-cyan-200/80 whitespace-nowrap">
