@@ -43,7 +43,7 @@ export function SectionHeader({
       >
         <span className={`w-2 h-2 rounded-full ${style.dot}`} />
         <span className="font-mono text-xs tracking-[0.22em] uppercase text-slate-300">
-          {index} // {eyebrow}
+          {index} &bull; {eyebrow}
         </span>
       </div>
 

@@ -38,20 +38,19 @@ export function HeroSection() {
                 Welcome to
               </span>
 
-              <div className="inline-flex items-start gap-2 sm:gap-3">
-                <h1 className="font-display text-[clamp(2.2rem,5.2vw,4rem)] font-black tracking-[0.06em] uppercase leading-[0.98]">
-                  <span className="block bg-gradient-to-b from-yellow-200 via-orange-400 to-pink-500 bg-clip-text text-transparent drop-shadow-[0_0_28px_rgba(251,146,60,0.38)]">
+              <h1 className="font-display text-[clamp(2.2rem,5.2vw,4rem)] font-black tracking-[0.06em] uppercase leading-[0.98]">
+                <span className="inline-flex items-start gap-2 sm:gap-2.5">
+                  <span className="bg-gradient-to-b from-yellow-200 via-orange-400 to-pink-500 bg-clip-text text-transparent drop-shadow-[0_0_28px_rgba(251,146,60,0.38)]">
                     CODE
                   </span>
-                  <span className="block bg-gradient-to-b from-yellow-200 via-orange-400 to-pink-500 bg-clip-text text-transparent drop-shadow-[0_0_28px_rgba(236,72,153,0.38)]">
-                    VENTURES
+                  <span className="text-sm sm:text-lg lg:text-xl font-black tracking-widest bg-gradient-to-b from-cyan-300 via-indigo-400 to-pink-400 bg-clip-text text-transparent drop-shadow-[0_0_14px_rgba(168,85,247,0.6)] mt-1">
+                    2026
                   </span>
-                </h1>
-
-                <span className="font-display text-sm sm:text-lg lg:text-xl font-black tracking-widest bg-gradient-to-b from-cyan-300 via-indigo-400 to-pink-400 bg-clip-text text-transparent drop-shadow-[0_0_14px_rgba(168,85,247,0.6)] mt-1">
-                  2026
                 </span>
-              </div>
+                <span className="block bg-gradient-to-b from-yellow-200 via-orange-400 to-pink-500 bg-clip-text text-transparent drop-shadow-[0_0_28px_rgba(236,72,153,0.38)]">
+                  VENTURES
+                </span>
+              </h1>
             </div>
 
             {/* Department Branding */}

@@ -1,4 +1,4 @@
-import { ExternalLink, Calendar, MapPin, Zap } from 'lucide-react';
+import { ExternalLink, Calendar, MapPin, Zap, Users, GraduationCap } from 'lucide-react';
 import { EVENT_META, GOOGLE_FORM_URL } from '../config/eventConfig';
 import { RevealOnScroll } from './RevealOnScroll';
 
@@ -27,7 +27,7 @@ export function RegistrationSection() {
                 <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-cyan-400/40 bg-cyan-500/10 mb-6">
                   <Zap className="w-4 h-4 text-amber-400" />
                   <span className="font-mono text-xs tracking-[0.22em] uppercase text-cyan-200">
-                    03 // ENLISTMENT PORTAL
+                    03 &bull; ENLISTMENT PORTAL
                   </span>
                 </div>
 
@@ -40,14 +40,22 @@ export function RegistrationSection() {
                   bring your mindset, business acumen, and technical edge to the arena.
                 </p>
 
-                <div className="mt-6 flex flex-wrap items-center justify-center gap-4 text-sm text-slate-300">
+                <div className="mt-6 flex flex-wrap items-center justify-center gap-3 sm:gap-4 text-sm text-slate-300">
                   <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-md bg-[#07122e]/90 border border-blue-500/40 font-hud tracking-wider uppercase">
-                    <Calendar className="w-4 h-4 text-cyan-400" />
+                    <Calendar className="w-4 h-4 text-cyan-400 shrink-0" />
                     {EVENT_META.date}
                   </span>
                   <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-md bg-[#07122e]/90 border border-cyan-400/40 font-hud tracking-wider uppercase">
-                    <MapPin className="w-4 h-4 text-amber-400" />
+                    <MapPin className="w-4 h-4 text-amber-400 shrink-0" />
                     {EVENT_META.institution}
+                  </span>
+                  <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-md bg-[#07122e]/90 border border-cyan-400/40 font-hud tracking-wider uppercase">
+                    <Users className="w-4 h-4 text-cyan-400 shrink-0" />
+                    Team Size: 1&ndash;4 Members
+                  </span>
+                  <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-md bg-[#07122e]/90 border border-blue-500/40 font-hud tracking-wider uppercase">
+                    <GraduationCap className="w-4 h-4 text-amber-400 shrink-0" />
+                    Open to All Colleges in Davangere
                   </span>
                 </div>
 

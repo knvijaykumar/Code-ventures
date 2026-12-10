@@ -6,7 +6,7 @@ const PILLARS = [
   {
     id: 'mindset',
     title: 'Mindset',
-    tag: 'PILLAR 01 // STRATEGY',
+    tag: 'PILLAR 01 • STRATEGY',
     description:
       'Cultivate resilience, rapid decision-making, and bold problem-solving under high-stakes competitive pressure.',
     icon: Brain,
@@ -19,7 +19,7 @@ const PILLARS = [
   {
     id: 'business',
     title: 'Business',
-    tag: 'PILLAR 02 // VENTURE',
+    tag: 'PILLAR 02 • VENTURE',
     description:
       'Transform raw ideas into viable ventures through sharp market thinking, value creation, and persuasive pitching.',
     icon: Briefcase,
@@ -32,7 +32,7 @@ const PILLARS = [
   {
     id: 'technology',
     title: 'Technology',
-    tag: 'PILLAR 03 // EXECUTION',
+    tag: 'PILLAR 03 • EXECUTION',
     description:
       'Engineer scalable, forward-looking solutions where modern software and technical execution power real impact.',
     icon: Cpu,

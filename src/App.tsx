@@ -5,10 +5,10 @@ import { ChiefGuestSection } from './components/ChiefGuestSection';
 import { DignitariesSection } from './components/DignitariesSection';
 import { EventCoordinatorsSection } from './components/EventCoordinatorsSection';
 import { RegistrationSection } from './components/RegistrationSection';
-import { FaqSection } from './components/FaqSection';
 import { RoundsSection } from './components/RoundsSection';
 import { AnnouncementSection } from './components/AnnouncementSection';
 import { CoordinatorsSection } from './components/CoordinatorsSection';
+import { ChatbotWidget } from './components/ChatbotWidget';
 import { Footer } from './components/Footer';
 
 export function App() {
@@ -22,12 +22,12 @@ export function App() {
         <DignitariesSection />
         <EventCoordinatorsSection />
         <RegistrationSection />
-        <FaqSection />
         <RoundsSection />
         <CoordinatorsSection />
         <AnnouncementSection />
       </main>
       <Footer />
+      <ChatbotWidget />
     </div>
   );
 }

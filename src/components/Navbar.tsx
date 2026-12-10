@@ -7,7 +7,6 @@ const NAV_LINKS = [
   { label: 'About', href: '#about' },
   { label: 'Chief Guest', href: '#chief-guest' },
   { label: 'Register', href: '#register' },
-  { label: 'FAQ', href: '#faq' },
   { label: 'Rounds', href: '#rounds' },
   { label: 'Coordinators', href: '#coordinators' },
 ];

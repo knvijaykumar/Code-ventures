@@ -19,7 +19,7 @@ export function DignitariesSection() {
             <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border border-amber-400/50 bg-[#07122e]/85 backdrop-blur-md shadow-[0_0_24px_rgba(251,191,36,0.18)] mb-4">
               <Award className="w-4 h-4 text-amber-400" />
               <span className="font-mono text-xs tracking-[0.24em] uppercase text-amber-200">
-                03 // Leadership &amp; Patronage
+                03 &bull; Leadership &amp; Patronage
               </span>
             </div>
 
