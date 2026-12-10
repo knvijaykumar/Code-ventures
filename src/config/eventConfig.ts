@@ -50,6 +50,8 @@ export interface RoundItem {
   duration?: string;
   tagline?: string;
   levels?: RoundLevel[];
+  howItWorks?: string[];
+  skillsTested?: string;
   designedBy?: string;
 }
 
@@ -73,16 +75,28 @@ export const COMPETITION_ROUNDS: RoundItem[] = [
     id: 2,
     code: 'ROUND 02',
     accent: 'purple',
-    name: '',
-    description: '',
+    name: 'CORPORATE CHAOS',
+    description:
+      'Welcome to the world of business! Build your own virtual company, make important decisions, manage money and resources, and compete with other teams. Handle unexpected challenges and see if your company can survive the competition.',
+    howItWorks: [
+      'Run your own virtual company.',
+      'Take on different business challenges.',
+      'Manage money, resources and risks.',
+      'Make quick decisions and compete with other teams.',
+    ],
+    skillsTested:
+      'Business Strategy, Financial Management, Leadership, Teamwork and Decision-Making.',
+    tagline: 'Build your empire. Survive the chaos. Dominate the market.',
     designedBy: 'Umer H U',
   },
   {
     id: 3,
     code: 'ROUND 03',
     accent: 'red',
-    name: '',
-    description: '',
+    name: 'RE:ENGINEER',
+    description:
+      'Uncover hidden logic, analyse systems, and reverse engineer the unknown. Test your creativity, observation, and problem-solving skills through exciting challenges.',
+    tagline: 'Break it down. Decode it. RE:ENGINEER it!',
     designedBy: 'Adarsha B U',
   },
 ];
@@ -232,7 +246,7 @@ export const RESPECTED_DIGNITARIES: Dignitary[] = [
     id: 'dig-4',
     name: 'Prof. Radhika Priya Y R',
     designation: 'Club Coordinator',
-    photoUrl: '',
+    photoUrl: '/faculty/radhika-priya.png',
   },
 ];
 
@@ -246,16 +260,16 @@ export interface EventCoordinator {
 
 export const EVENT_COORDINATORS: EventCoordinator[] = [
   {
-    id: 'ec-1',
-    name: 'Prof. Madhu B G',
-    designation: 'Event Coordinator',
-    photoUrl: '/faculty/madhu.png',
-  },
-  {
     id: 'ec-2',
     name: 'Prof. Priyanka R N',
     designation: 'Event Coordinator',
     photoUrl: '/faculty/priyanka.png',
+  },
+  {
+    id: 'ec-1',
+    name: 'Prof. Madhu B G',
+    designation: 'Event Coordinator',
+    photoUrl: '/faculty/madhu.png',
   },
 ];
 

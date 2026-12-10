@@ -158,9 +158,42 @@ export function RoundsSection() {
                         )}
                       </div>
                     ) : hasDesc ? (
-                      <p className="text-slate-300 leading-relaxed text-sm sm:text-base">
-                        {round.description}
-                      </p>
+                      <div className="space-y-3.5">
+                        <p className="text-slate-300 leading-relaxed text-xs sm:text-sm">
+                          {round.description}
+                        </p>
+
+                        {round.howItWorks && round.howItWorks.length > 0 && (
+                          <div className="rounded-xl border border-blue-500/25 bg-[#040b22]/80 p-3 space-y-1.5">
+                            <span className="block font-mono text-[10px] tracking-[0.18em] uppercase text-cyan-300">
+                              How It Works
+                            </span>
+                            <ul className="space-y-1 text-xs text-slate-300">
+                              {round.howItWorks.map((step) => (
+                                <li key={step} className="flex items-start gap-2">
+                                  <span className="mt-1.5 w-1 h-1 rounded-full bg-cyan-400 shrink-0" />
+                                  <span>{step}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        )}
+
+                        {round.skillsTested && (
+                          <p className="text-xs text-slate-300 leading-relaxed">
+                            <span className="font-mono text-[10px] tracking-[0.16em] uppercase text-blue-300 mr-1.5">
+                              Skills Tested:
+                            </span>
+                            {round.skillsTested}
+                          </p>
+                        )}
+
+                        {hasTagline && (
+                          <p className="pt-2 border-t border-blue-500/20 font-hud text-sm italic tracking-wide text-cyan-200/90 leading-relaxed">
+                            &ldquo;{round.tagline}&rdquo;
+                          </p>
+                        )}
+                      </div>
                     ) : (
                       <div className="space-y-2.5" aria-label={`${round.code} description pending`}>
                         <div className="h-3.5 w-full rounded bg-slate-800/50" />
