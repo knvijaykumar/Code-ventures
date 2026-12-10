@@ -66,21 +66,23 @@ export function RocketIntro() {
   return (
     <div
       aria-hidden="true"
-      className={`fixed inset-0 z-[100] bg-[#04091b] flex items-center justify-center p-4 transition-opacity duration-[650ms] ease-out ${
+      className={`fixed inset-0 z-[100] bg-[#04091b] flex items-center justify-center overflow-hidden transition-opacity duration-[650ms] ease-out ${
         fadingOut ? 'opacity-0 pointer-events-none' : 'opacity-100'
       }`}
     >
-      <video
-        ref={videoRef}
-        src="/rocket-intro.mp4"
-        autoPlay
-        muted
-        playsInline
-        preload="auto"
-        onEnded={() => dismissIntro(false)}
-        onError={() => dismissIntro(true)}
-        className="w-full h-full max-w-[100vw] max-h-[100dvh] object-contain select-none"
-      />
+      <div className="w-full h-full flex items-center justify-center animate-rocket-launch-up">
+        <video
+          ref={videoRef}
+          src="/rocket-intro.mp4"
+          autoPlay
+          muted
+          playsInline
+          preload="auto"
+          onEnded={() => dismissIntro(false)}
+          onError={() => dismissIntro(true)}
+          className="w-full h-full max-w-[100vw] max-h-[100dvh] object-contain select-none"
+        />
+      </div>
 
       <button
         type="button"

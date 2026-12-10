@@ -158,6 +158,18 @@
   }
 }
 
+@keyframes rocket-launch-up {
+  0% {
+    transform: translateY(12vh) scale(0.96);
+  }
+  22% {
+    transform: translateY(8vh) scale(1);
+  }
+  100% {
+    transform: translateY(-105vh) scale(1.04);
+  }
+}
+
 .animate-spin-slow {
   animation: spin-slow 26s linear infinite;
 }
@@ -192,5 +204,9 @@
 
 .animate-logo-shine {
   animation: logo-shine 3.2s ease-in-out infinite;
+}
+
+.animate-rocket-launch-up {
+  animation: rocket-launch-up 3.5s cubic-bezier(0.32, 0.08, 0.24, 1) forwards;
 }
 
