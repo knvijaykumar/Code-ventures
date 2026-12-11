@@ -116,7 +116,7 @@ export function ChatbotWidget() {
               </div>
               <div>
                 <h3 className="font-display text-xs sm:text-sm font-bold tracking-wider uppercase text-white">
-                  {EVENT_META.name} AI
+                  {EVENT_META.name}
                 </h3>
                 <span className="font-mono text-[10px] tracking-widest uppercase text-cyan-300/85">
                   FAQ &amp; Event Assistant
@@ -208,7 +208,7 @@ export function ChatbotWidget() {
       >
         <Bot className="w-5 h-5" />
         <span className="font-hud text-xs sm:text-sm font-bold tracking-[0.14em] uppercase">
-          {open ? 'Close' : 'Ask AI / FAQ'}
+          {open ? 'Close' : 'FAQ'}
         </span>
       </button>
     </div>

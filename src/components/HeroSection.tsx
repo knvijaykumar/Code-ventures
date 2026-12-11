@@ -86,13 +86,6 @@ export function HeroSection() {
                   {EVENT_META.institution}
                 </span>
               </div>
-
-              <div className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-lg border border-blue-500/40 bg-[#07122e]/80 backdrop-blur-md shadow-[0_0_16px_rgba(37,99,235,0.15)]">
-                <Users className="w-4 h-4 text-cyan-400" />
-                <span className="font-hud text-sm sm:text-base font-semibold tracking-wider uppercase text-slate-100">
-                  Team Size: 2&ndash;4 Members
-                </span>
-              </div>
             </div>
 
             {/* Live Event Countdown */}
@@ -119,9 +112,15 @@ export function HeroSection() {
             </div>
           </div>
 
-          {/* Right Circular 3D Rotating Logo Showcase (BIET -> CSBS -> CODE VENTURES) */}
-          <div className="lg:col-span-5 flex justify-center py-4 lg:py-0">
+          {/* Right Circular 3D Rotating Logo Showcase + Team Size */}
+          <div className="lg:col-span-5 flex flex-col items-center gap-5 py-4 lg:py-0">
             <HeroLogoShowcase />
+            <div className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-lg border border-cyan-400/45 bg-[#07122e]/85 backdrop-blur-md shadow-[0_0_20px_rgba(34,211,238,0.2)]">
+              <Users className="w-4 h-4 text-cyan-400 shrink-0" />
+              <span className="font-hud text-sm sm:text-base font-semibold tracking-wider uppercase text-slate-100">
+                Team Size: 2&ndash;4 Members
+              </span>
+            </div>
           </div>
         </div>
       </div>
