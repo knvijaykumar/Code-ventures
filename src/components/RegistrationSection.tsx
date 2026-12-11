@@ -51,7 +51,7 @@ export function RegistrationSection() {
                   </span>
                   <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-md bg-[#07122e]/90 border border-cyan-400/40 font-hud tracking-wider uppercase">
                     <Users className="w-4 h-4 text-cyan-400 shrink-0" />
-                    Team Size: 1&ndash;4 Members
+                    Team Size: 2&ndash;4 Members
                   </span>
                   <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-md bg-[#07122e]/90 border border-blue-500/40 font-hud tracking-wider uppercase">
                     <GraduationCap className="w-4 h-4 text-amber-400 shrink-0" />

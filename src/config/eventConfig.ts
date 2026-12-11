@@ -225,6 +225,18 @@ export interface Dignitary {
 
 export const RESPECTED_DIGNITARIES: Dignitary[] = [
   {
+    id: 'dig-4',
+    name: 'Prof. Radhika Priya Y R',
+    designation: 'Club Coordinator',
+    photoUrl: '/faculty/radhika-priya.png',
+  },
+  {
+    id: 'dig-3',
+    name: 'Dr. Vinutha H P',
+    designation: 'Programme Coordinator',
+    photoUrl: '/faculty/vinutha.jpg',
+  },
+  {
     id: 'dig-1',
     name: 'Prof. Y. Vrushabendrappa',
     designation: 'Director, BIET, Davangere',
@@ -235,18 +247,6 @@ export const RESPECTED_DIGNITARIES: Dignitary[] = [
     name: 'Dr. H. B. Aravind',
     designation: 'Principal, BIET, Davangere',
     photoUrl: '/faculty/aravind.jpg',
-  },
-  {
-    id: 'dig-3',
-    name: 'Dr. Vinutha H P',
-    designation: 'Programme Coordinator',
-    photoUrl: '/faculty/vinutha.jpg',
-  },
-  {
-    id: 'dig-4',
-    name: 'Prof. Radhika Priya Y R',
-    designation: 'Club Coordinator',
-    photoUrl: '/faculty/radhika-priya.png',
   },
 ];
 
@@ -291,7 +291,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'faq-2',
     question: 'What is the team size?',
     answer:
-      'Teams must have 1 to 4 members. A participant can be part of only one team, and the team leader submits the details of all members.',
+      'Teams must have 2 to 4 members. A participant can be part of only one team, and the team leader submits the details of all members.',
   },
   {
     id: 'faq-3',
