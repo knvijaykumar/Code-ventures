@@ -208,7 +208,7 @@ export function ChatbotWidget() {
       >
         <Bot className="w-5 h-5" />
         <span className="font-hud text-xs sm:text-sm font-bold tracking-[0.14em] uppercase">
-          {open ? 'Close' : 'Ask AI / FAQ'}
+          {open ? 'Close' : 'FAQ'}
         </span>
       </button>
     </div>
