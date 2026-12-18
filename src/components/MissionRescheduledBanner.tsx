@@ -16,7 +16,7 @@ export function MissionRescheduledBanner() {
 
         <div className="relative rounded-[14.5px] bg-[#050d24]/92 backdrop-blur-xl px-4 py-4 sm:px-5 sm:py-5">
           {/* HUD Header */}
-          <div className="flex flex-wrap items-center justify-center lg:justify-between gap-2 pb-3 border-b border-cyan-400/20">
+          <div className="flex flex-wrap items-center justify-center lg:justify-start gap-2 pb-3 border-b border-cyan-400/20">
             <div className="inline-flex items-center gap-2">
               <span className="relative flex h-7 w-7 items-center justify-center rounded-lg border border-amber-400/50 bg-amber-400/10 text-amber-300 shadow-[0_0_14px_rgba(251,191,36,0.3)]">
                 <ShieldAlert className="w-4 h-4 animate-pulse" />
@@ -25,10 +25,6 @@ export function MissionRescheduledBanner() {
                 MISSION RESCHEDULED
               </span>
             </div>
-
-            <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full border border-cyan-400/40 bg-cyan-400/10 font-mono text-[10px] tracking-[0.18em] uppercase text-cyan-200">
-              PRIORITY DISPATCH
-            </span>
           </div>
 
           {/* Prominent New Date */}

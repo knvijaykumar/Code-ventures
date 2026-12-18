@@ -1,4 +1,4 @@
-import { Calendar, MapPin, ArrowRight, Users } from 'lucide-react';
+import { MapPin, ArrowRight, Users } from 'lucide-react';
 import { EVENT_META, GOOGLE_FORM_URL } from '../config/eventConfig';
 import { CountdownTimer } from './CountdownTimer';
 import { HeroLogoShowcase } from './HeroLogoShowcase';
@@ -72,15 +72,8 @@ export function HeroSection() {
               {EVENT_META.tagline}
             </p>
 
-            {/* Date & Venue Telemetry */}
+            {/* Venue & Team Telemetry */}
             <div className="mt-6 flex flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-4">
-              <div className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-lg border border-blue-500/40 bg-[#07122e]/80 backdrop-blur-md shadow-[0_0_16px_rgba(37,99,235,0.15)]">
-                <Calendar className="w-4 h-4 text-cyan-400" />
-                <span className="font-hud text-sm sm:text-base font-semibold tracking-wider uppercase text-slate-100">
-                  {EVENT_META.date}
-                </span>
-              </div>
-
               <div className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-lg border border-cyan-400/40 bg-[#07122e]/80 backdrop-blur-md shadow-[0_0_16px_rgba(34,211,238,0.15)]">
                 <MapPin className="w-4 h-4 text-amber-400" />
                 <span className="font-hud text-sm sm:text-base font-semibold tracking-wider uppercase text-slate-100">
