@@ -41,19 +41,21 @@ export function MissionRescheduledBanner() {
           </div>
 
           {/* Official Announcement Message */}
-          <div className="mt-3.5 space-y-2 font-hud text-sm sm:text-base text-slate-200 leading-relaxed text-center lg:text-left">
-            <p className="text-cyan-100/95 font-medium">
-              Every great mission deserves the right moment.
+          <div className="mt-3.5 space-y-2.5 font-hud text-sm sm:text-base text-slate-200 leading-relaxed text-center lg:text-left">
+            <p className="font-display text-xs sm:text-sm font-bold tracking-[0.14em] uppercase text-cyan-200 drop-shadow-[0_0_10px_rgba(34,211,238,0.45)]">
+              SOME MISSIONS ARE WORTH THE WAIT.
             </p>
-            <p>
-              Code Ventures has been rescheduled to{' '}
-              <span className="font-bold text-amber-300 drop-shadow-[0_0_10px_rgba(251,191,36,0.45)]">
-                26 February 2027
-              </span>
-              .
+            <p className="text-slate-200">
+              The preparation continues. The stakes are rising. The challenge is evolving.
             </p>
             <p className="text-slate-300">
-              The mission isn&apos;t cancelled. It&apos;s just getting bigger. Prepare yourself, heroes!
+              We&apos;re not stepping back. We&apos;re preparing for something bigger.
+            </p>
+            <p className="font-display text-xs sm:text-sm font-extrabold tracking-[0.14em] uppercase text-amber-300 drop-shadow-[0_0_12px_rgba(251,191,36,0.5)] pt-0.5">
+              CODE VENTURES &mdash; 26 FEBRUARY 2027
+            </p>
+            <p className="text-cyan-100/95 font-medium">
+              Your moment is coming. Be ready.
             </p>
           </div>
         </div>
