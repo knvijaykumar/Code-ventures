@@ -2,6 +2,7 @@ import { Calendar, MapPin, ArrowRight, Users } from 'lucide-react';
 import { EVENT_META, GOOGLE_FORM_URL } from '../config/eventConfig';
 import { CountdownTimer } from './CountdownTimer';
 import { HeroLogoShowcase } from './HeroLogoShowcase';
+import { MissionRescheduledBanner } from './MissionRescheduledBanner';
 
 export function HeroSection() {
   return (
@@ -94,6 +95,9 @@ export function HeroSection() {
                 </span>
               </div>
             </div>
+
+            {/* Mission Rescheduled Announcement */}
+            <MissionRescheduledBanner />
 
             {/* Live Event Countdown */}
             <CountdownTimer />

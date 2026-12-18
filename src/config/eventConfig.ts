@@ -17,14 +17,14 @@ export interface EventMeta {
 
 export const EVENT_META: EventMeta = {
   name: 'CODE VENTURES',
-  date: 'December 21, 2026',
+  date: '26 February 2027',
   institution: 'BIET, Davangere',
   tagline: 'Assemble Your Mindset. Architect the Venture. Command Technology.',
 };
 
 export const EVENT_COUNTDOWN = {
   /** Confirmed event date (YYYY-MM-DD) in IST */
-  date: '2026-12-21',
+  date: '2027-02-26',
   /**
    * Configurable event start time in 24-hour HH:MM:SS (IST / Asia/Kolkata).
    * Leave empty ('') until the official start time is confirmed.
